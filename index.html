@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Эмиль Мустафин — автоматизация продаж и бизнес-процессов</title>
+    <meta
+      name="description"
+      content="Связываю CRM, мессенджеры и аналитику. Показываю на примерах, как автоматизировать обработку заявок, запись на услуги и повторные продажи."
+    />
+    <meta name="theme-color" content="#151515" />
+    <meta property="og:title" content="Автоматизация продаж и бизнес-процессов" />
+    <meta
+      property="og:description"
+      content="CRM, ИИ-ассистенты и аналитика для бизнеса. Посмотрите, как проходит заявка от первого сообщения до оплаты."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preload" as="font" href="assets/inter-cyrillic.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="assets/inter-latin.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="symbols">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol id="corner" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" /></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" /></symbol>
+    </svg>
+    <a class="skip" href="#intro">К содержанию</a>
+    <header class="wrap">
+      <a class="brand" href="#top"
+        ><img src="assets/mark.svg" alt="" width="37" height="30" />Эмиль Мустафин</a
+      >
+      <a
+        class="button outline"
+        href="https://t.me/Emilen_digitals"
+        target="_blank"
+        rel="noopener"
+        aria-label="Обсудить проект — написать в Telegram"
+        ><span>Обсудить проект</span><span class="compact">Написать</span>
+        <svg aria-hidden="true" class="icon"><use href="#corner" /></svg
+      ></a>
+      <button type="button" id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+      <nav id="menu" aria-label="Навигация">
+        <a href="#solutions">Решения</a>
+        <a href="#projects">Проекты</a>
+        <a href="#process">Этапы работы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+    <main>
+      <section class="wrap hero" id="intro" aria-labelledby="title">
+        <h1 id="title">Автоматизация продаж<br /><span>и бизнес-процессов</span></h1>
+        <div class="intro-grid">
+          <div class="specialties">
+            <svg viewBox="0 0 240 144" class="coil" aria-hidden="true"></svg>
+            <p>CRM и интеграции<br />ИИ-ассистенты<br />Сквозная аналитика</p>
+          </div>
+          <figure>
+            <div class="portrait">
+              <i></i><i></i><i></i><i></i>
+              <img
+                src="assets/portrait.webp"
+                alt="Эмиль Мустафин"
+                width="1122"
+                height="1402"
+                fetchpriority="high"
+              />
+            </div>
+            <figcaption>Эмиль Мустафин</figcaption>
+          </figure>
+          <div class="pitch">
+            <p>
+              Помогаю бизнесу быстрее отвечать клиентам, не терять заявки и видеть весь путь от первого
+              сообщения до оплаты.
+            </p>
+            <a class="button solid" href="#projects"
+              >Смотреть проекты <svg aria-hidden="true" class="icon down"><use href="#arrow" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="rail">
+          <a href="#solutions"
+            ><svg aria-hidden="true" class="icon down"><use href="#arrow" /></svg>Листайте вниз</a
+          >
+          <span class="available">Открыт для новых проектов</span>
+        </div>
+      </section>
+
+      <section id="solutions" class="paper block" aria-labelledby="solutions-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="label">Решения</div>
+            <h2 id="solutions-title">Где теряются заявки<br /><span>и как это исправить</span></h2>
+          </div>
+          <div class="bento">
+            <article class="card wide">
+              <h3>Клиент пишет, когда офис закрыт</h3>
+              <p>
+                ИИ-ассистент уточняет детали заказа и передаёт их менеджеру. Утром уже можно готовить
+                расчёт.
+              </p>
+              <div class="sample chat">
+                <div class="row"><b>Заявка с сайта</b><small>Пример диалога</small></div>
+                <div class="bubble">Сколько стоит кухня на три метра?<time>23:14</time></div>
+                <div class="bubble bot">
+                  Добрый вечер! Для расчёта уточню, какие фасады вы хотите — матовые или глянцевые?<time
+                    >23:15 <span>✓✓</span></time
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <h3>Заявки в разных чатах</h3>
+              <p>
+                Собираю сообщения и звонки в CRM. У каждой сделки есть ответственный и срок следующего
+                контакта.
+              </p>
+              <div class="sample pipeline">
+                <div class="sources"><span>Авито</span><span>Telegram</span><span>Сайт</span></div>
+                <svg viewBox="0 0 270 50" aria-hidden="true">
+                  <path d="M44 0v10q0 12 12 12h158q12 0 12-12V0M135 0v46m-6-6 6 6 6-6" />
+                </svg>
+                <b>Новая сделка в CRM</b>
+              </div>
+            </article>
+            <article class="card">
+              <h3>Нет повторного визита</h3>
+              <p>
+                После оказания услуги CRM запомнит дату и напомнит клиенту, когда пора записаться снова.
+              </p>
+              <div class="sample reminder">
+                <div class="calendar"><small>ИЮН</small>14</div>
+                <div>
+                  <b>Плановое обслуживание</b><small>Через 180 дней после визита</small
+                  ><span
+                    ><svg aria-hidden="true" class="icon"><use href="#check" /></svg>Напоминание
+                    отправлено</span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="card wide">
+              <h3>Непонятно, окупается ли реклама</h3>
+              <p>
+                Связываю расходы по каналам с оплатами. В отчёте видно, какие источники приводят покупателей
+                и сколько стоит продажа.
+              </p>
+              <div class="sample report">
+                <div class="row"><b>Воронка продаж</b><small>Пример за месяц</small></div>
+                <div class="bar">Заявки <i style="--size: 100%"></i><b>120</b></div>
+                <div class="bar">Расчёты <i style="--size: 60%"></i><b>72</b></div>
+                <div class="bar">Оплаты <i style="--size: 20%"></i><b>24</b></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="block wrap" aria-labelledby="projects-title">
+        <div class="section-head">
+          <div class="label">Проекты</div>
+          <div>
+            <h2 id="projects-title">Автоматизация <span>на практике</span></h2>
+            <p>Выберите пример и пройдите по этапам. Данные в демонстрации условные.</p>
+          </div>
+        </div>
+        <div class="choices" role="group" aria-label="Примеры проектов">
+          <button aria-pressed="true">Мебель на заказ</button>
+          <button aria-pressed="false">Выездной сервис</button>
+          <button aria-pressed="false">Оптовая торговля</button>
+        </div>
+        <article class="demo">
+          <div class="demo-head">
+            <h3 id="demo-title"></h3>
+            <span class="counter"></span>
+          </div>
+          <div class="demo-body">
+            <div class="stage">
+              <div class="sheet">
+                <div class="row"><b id="record"></b><span id="state"></span></div>
+                <dl></dl>
+              </div>
+            </div>
+            <div class="explanation" aria-live="polite" aria-atomic="true">
+              <div id="step-number" class="label"></div>
+              <h4></h4>
+              <p></p>
+            </div>
+          </div>
+          <div class="controls">
+            <div class="steps" role="group" aria-label="Этапы проекта"></div>
+            <button class="prev" aria-label="Предыдущий этап">
+              <svg aria-hidden="true" class="icon back"><use href="#arrow" /></svg>
+            </button>
+            <button class="button solid next">
+              <span>Далее</span> <svg aria-hidden="true" class="icon"><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </article>
+        <div class="others">
+          <h3>Другие задачи</h3>
+          <div>
+            <details>
+              <summary>
+                Как связать заказ и производство?<svg aria-hidden="true" class="icon">
+                  <use href="#plus" />
+                </svg>
+              </summary>
+              <p>
+                Когда менеджер подтверждает заказ, система сверяет спецификацию с остатками материалов. Если
+                чего-то не хватает, закупщик получает задачу. Когда всё готово, цех видит заказ в
+                расписании, а менеджер — дату отгрузки в CRM.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Как проверить документы по рейсу?<svg aria-hidden="true" class="icon">
+                  <use href="#plus" />
+                </svg>
+              </summary>
+              <p>
+                Система находит рейс по реквизитам накладной и сверяет её с заказом. Если в акте другой вес
+                груза или нет подписи, логист получает конкретный вопрос. После исправления комплект уходит
+                в бухгалтерию.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Как узнать прибыль по каждому товару?<svg aria-hidden="true" class="icon">
+                  <use href="#plus" />
+                </svg>
+              </summary>
+              <p>
+                Объединяю отчёты маркетплейса с закупочными ценами по артикулу. Из выручки по каждой позиции
+                вычитаются себестоимость, комиссии, расходы на рекламу, доставку и возвраты. Так видно,
+                почему ходовой товар может приносить убыток.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="process" class="block paper" aria-labelledby="process-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="label">Этапы работы</div>
+            <h2 id="process-title">От аудита до запуска</h2>
+          </div>
+          <ol class="timeline">
+            <li>
+              <h3>Разбираю путь клиента</h3>
+              <p>
+                Вместе проходим путь от первого обращения до сделки. Проверяю время ответа и нахожу этапы,
+                где заявка остаётся без внимания.
+              </p>
+            </li>
+            <li>
+              <h3>Настраиваю систему</h3>
+              <p>
+                Связываю каналы с CRM, распределяю заявки между менеджерами и настраиваю напоминания.
+                Проверяем сценарии на тестовых заказах.
+              </p>
+            </li>
+            <li>
+              <h3>Обучаю команду</h3>
+              <p>
+                Показываю, как работать со сделкой и разбирать исключения. После запуска сверяю показатели с
+                исходными и корректирую настройки.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="block wrap" id="contact" aria-labelledby="contact-title">
+        <div class="section-head">
+          <div class="label">Контакты</div>
+          <div>
+            <h2 id="contact-title">Обсудим <span>ваш проект?</span></h2>
+            <p>
+              Расскажите, чем занимается компания, откуда приходят заявки и где возникают задержки.
+              Подскажу, что стоит автоматизировать в первую очередь.
+            </p>
+            <div class="contact-actions">
+              <a
+                class="button solid contact-link"
+                href="https://t.me/Emilen_digitals"
+                target="_blank"
+                rel="noopener"
+                >Написать в Telegram <svg aria-hidden="true" class="icon"><use href="#corner" /></svg
+              ></a>
+              <a class="handle" href="https://t.me/Emilen_digitals" target="_blank" rel="noopener"
+                >@Emilen_digitals</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap rail">
+      <a class="brand" href="#top"
+        ><img src="assets/mark.svg" alt="" width="32" height="26" />Эмиль Мустафин</a
+      >
+      <a href="#top"
+        >Наверх <svg aria-hidden="true" class="icon up"><use href="#arrow" /></svg
+      ></a>
+    </footer>
+  </body>
+</html>
